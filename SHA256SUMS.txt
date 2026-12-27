@@ -1,0 +1,2 @@
+8fee42c33535bbea5599b4f9d73a6d65eebd2fd2552503e413506132309f638e  AnimeFlow-AF11.16-Win11-x64.zip
+cd05578df07e1394994ab1c8229969b2c362a55d5debd8fd7479456c22c1c5af  AnimeFlow-Internal-Production-0.4.9-x64-AF11.16.exe
