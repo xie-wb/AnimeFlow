@@ -4,7 +4,7 @@
 
 [直接下载 Windows x64 安装包](https://github.com/xie-wb/AnimeFlow/releases/download/v12.29/Director-12.29-Win-x64.zip)，或在 [12.29 预发布页](https://github.com/xie-wb/AnimeFlow/releases/tag/v12.29) 的 Assets 里找 **Director-12.29-Win-x64.zip**。GitHub 自带的 Source code 和绿色 Code 按钮下载的是文档快照。Windows 11 x64 安装程序在上面的独立 ZIP 里。
 
-此版本为未签名的预览版。核对发布账号和文件名，遵循系统安全提示。请先备份已有工程和作品，避免覆盖现用环境。
+此版本为未签名的预览版。核对发布账号和文件名，遵循系统安全提示。云端请自行配置，忽略原包中转交登录信息的建议。切勿向任何人发送 SSH 密码、私钥和会话文件。请先备份已有工程和作品，避免覆盖现用环境。
 
 1. 在下载目录打开 PowerShell，执行下面的只读命令，把输出与发布页或 [SHA256SUMS.txt](../SHA256SUMS.txt) 中 ZIP 对应的那行逐字符比对。文件不一致时停止使用。
 2. 右键 ZIP → 全部解压。在解压后的 链接版导演台软件-12.29 文件夹里，核对 EXE 的 SHA-256。文件哈希用于检查内容，无法代替发布者签名。
