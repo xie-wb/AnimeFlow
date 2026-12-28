@@ -2,23 +2,23 @@
 
 ## 下载哪个文件
 
-在 [AF11.16 预发布页](https://github.com/xie-wb/AnimeFlow/releases/tag/AF11.16) 的 Assets 里找 **AnimeFlow-AF11.16-Win11-x64.zip**。GitHub 自带的 Source code 和绿色 Code 按钮下载的是文档快照。Windows 11 x64 安装程序在上面的独立 ZIP 里。
+[直接下载 Windows x64 安装包](https://github.com/xie-wb/AnimeFlow/releases/download/v12.29/Director-12.29-Win-x64.zip)，或在 [12.29 预发布页](https://github.com/xie-wb/AnimeFlow/releases/tag/v12.29) 的 Assets 里找 **Director-12.29-Win-x64.zip**。GitHub 自带的 Source code 和绿色 Code 按钮下载的是文档快照。Windows 11 x64 安装程序在上面的独立 ZIP 里。
 
 此版本为未签名的预览版。核对发布账号和文件名，遵循系统安全提示。请先备份已有工程和作品，避免覆盖现用环境。
 
 1. 在下载目录打开 PowerShell，执行下面的只读命令，把输出与发布页或 [SHA256SUMS.txt](../SHA256SUMS.txt) 中 ZIP 对应的那行逐字符比对。文件不一致时停止使用。
-2. 右键 ZIP → 全部解压。在解压后的 AnimeFlow-AF11.16 文件夹里，核对 EXE 的 SHA-256。文件哈希用于检查内容，无法代替发布者签名。
-3. 确认来源后再运行安装程序，优先用默认路径。若自选，请使用较短的目录。应用里显示的版本号是 0.4.9，交付编号为 AF11.16。
+2. 右键 ZIP → 全部解压。在解压后的 链接版导演台软件-12.29 文件夹里，核对 EXE 的 SHA-256。文件哈希用于检查内容，无法代替发布者签名。
+3. 确认来源后再运行安装程序，优先用默认路径。若自选，请使用较短的目录。应用里显示的版本号是 0.4.9，交付编号为 12.29。
 4. 选好作品与缓存位置，打开左下角「本地服务状态」。只想试豆包工作时，直接看 [连接教程](doubao.md)。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\AnimeFlow-AF11.16-Win11-x64.zip'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\Director-12.29-Win-x64.zip'
 ```
 
 在解压出的目录中核对 EXE。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\AnimeFlow-Internal-Production-0.4.9-x64-AF11.16.exe'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\链接版导演台-0.4.9-x64-安装包.exe'
 ```
 
 哈希命令可参见 [Microsoft 的 Get-FileHash 文档](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-filehash?view=powershell-7.5)。
@@ -27,7 +27,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath '.\AnimeFlow-Internal-Production-0.4
 
 | 想做什么 | 需要什么 | 第一个要检查的地方 |
 | --- | --- | --- |
-| 让豆包读草稿或查队列 | 正在运行的 AnimeFlow、支持本机执行的豆包电脑版 | 同一 Windows 用户，工作任务选「本地电脑」 |
+| 让豆包读草稿或查队列 | 正在运行的 链接版导演台、支持本机执行的豆包电脑版 | 同一 Windows 用户，工作任务选「本地电脑」 |
 | 本机生成 H3 视频 | 适配的硬件、ComfyUI、节点和模型 | 本地服务状态 → 本机 ComfyUI |
 | 使用已就绪的 AutoDL | 自己的实例、兼容执行服务、模型、Windows SSH 客户端 | 本地服务状态 → 云端算力 · AutoDL |
 | 使用图片、声音、音乐、2K | 所选功能对应的环境和模型 | 先在相应工作台检查，再按需配置 |
